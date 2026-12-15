@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harithas Uthayakumar | Data Analyst &amp; Data Science Portfolio</title>
+<meta name="description" content="Portfolio of Harithas Uthayakumar: MSc Data Science graduate (University of South Wales) and AWS Certified Cloud Practitioner, looking for data analyst, BI and data science roles in the UK.">
+<meta property="og:title" content="Harithas Uthayakumar | Data Analyst &amp; Data Science Portfolio">
+<meta property="og:description" content="MSc Data Science graduate. Data projects, CV and contact details.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='32' font-weight='700' text-anchor='middle' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fafaf7; --surface:#ffffff; --text:#1c1f1e; --muted:#5b6461; --line:#e4e6e2;
+  --accent:#0f766e; --accent-soft:#e3f2f0; --accent-ink:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121514; --surface:#1a1e1d; --text:#ecefed; --muted:#9aa5a1; --line:#2a302e;
+         --accent:#4fd1c0; --accent-soft:#16312e; --accent-ink:#06201c; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.brand{font-weight:700;text-decoration:none;color:var(--text)}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.nav nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.nav nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 48px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:680px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;
+  text-decoration:none;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
+.card h3{margin:0 0 8px;font-size:18px;line-height:1.3}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.card .spacer{flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.pts{margin:0 0 14px;padding-left:18px;color:var(--muted);font-size:14.5px}
+.pts li{margin-bottom:4px}
+.tags li{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600}
+.card a.more{font-weight:600;font-size:14px;text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+.status{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.two{display:grid;gap:36px;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.tl{border-left:2px solid var(--line);padding-left:20px;margin-left:4px}
+.tl .item{position:relative;margin-bottom:26px}
+.tl .item::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--bg)}
+.tl h4{margin:0;font-size:17px}
+.tl .meta{color:var(--muted);font-size:14px;margin:2px 0 6px}
+.tl ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.skills{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.skills h4{margin:0 0 8px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:14px}
+.contact-grid{display:grid;gap:36px;grid-template-columns:1fr 1.2fr}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+.clist{list-style:none;margin:0;padding:0}
+.clist li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;font-size:15px}
+.clist b{min-width:78px;color:var(--muted);font-weight:600}
+.clist a{word-break:break-all}
+form label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+form input,form textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--surface);color:var(--text);font:inherit;margin-bottom:14px}
+form input:focus,form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<script>
+  // Phone is hidden while empty. To show one, put it between the quotes, e.g. "07123 456789".
+  const PHONE = "";
+
+  // GitHub repo links per project. Paste the full repo URL between the quotes.
+  // Empty = the card links to your GitHub profile instead.
+  const REPOS = {
+    qms: "",
+    segmentation: "",
+    xray: "",
+    breast: "",
+    severn: "",
+    datasafe: ""
+  };
+</script>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Harithas U.</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#background">Background</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="wrap hero" id="home">
+  <p class="eyebrow">Data Analytics &middot; Data Science &middot; United Kingdom</p>
+  <h1>Harithas Uthayakumar</h1>
+  <p class="lead">MSc Data Science graduate from the University of South Wales with a Data Analyst internship behind me. I work with SQL, Python, Power BI and machine learning on real datasets, and I am looking for an entry-level data analyst, BI, data science or data engineering role in the UK.</p>
+  <div class="btns">
+    <a class="btn primary" href="Harithas%20Resume.pdf" download="Harithas_Uthayakumar_CV.pdf">Download CV</a>
+    <a class="btn ghost" href="#projects">View projects</a>
+    <a class="btn ghost" href="#contact">Contact me</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="sub">Who I am and what I am aiming for.</p>
+    <div class="two">
+      <div>
+        <p>I completed an MSc in Data Science at the University of South Wales (February 2025 &ndash; September 2026), building on a BSc in Applied Mathematics and Computing from the University of Jaffna, Sri Lanka. Before that I worked as a Data Analyst Intern at Virtusa.</p>
+        <p>My project work covers healthcare data analytics with SPC and Streamlit, customer segmentation and retention, machine learning for medical imaging and diagnosis, and time-series analysis. I also hold the AWS Certified Cloud Practitioner certification.</p>
+        <p>I am targeting UK roles such as Data Analyst, Business Intelligence Analyst, Data Scientist, Machine Learning Engineer and Data Engineer.</p>
+      </div>
+      <ul class="clist">
+        <li><b>Education</b><span>MSc Data Science (completed Sep 2026)</span></li>
+        <li><b>Certified</b><span>AWS Certified Cloud Practitioner</span></li>
+        <li><b>Looking for</b><span>Entry-level data roles</span></li>
+        <li><b>Location</b><span>Liverpool, England</span></li>
+        <li><b>Email</b><span><a href="mailto:harithas.uthay@gmail.com">harithas.uthay@gmail.com</a></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Selected data projects from my MSc. Web and cloud projects, and anything not shown here, are on my <a href="https://www.linkedin.com/in/harithas28/details/projects/" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/harithas17" target="_blank" rel="noopener">GitHub</a>.</p>
+    <div class="grid">
+
+      <article class="card" data-repo="qms">
+        <p class="status">MSc dissertation &middot; Healthcare analytics</p>
+        <h3>Scoping a Data-Driven Quality Management System (QMS) for Healthcare Quality Performance</h3>
+        <p>Prototype investigating how public waiting-time data can support quality control and quality assurance in a healthcare QMS. Analysed 36,633 records across 19 variables from StatsWales Referral to Treatment (RTT) data for Cardiff &amp; Vale University Health Board (Sep 2011 &ndash; Jun 2026).</p>
+        <ul class="pts"><li>Built a Python and SQLite workflow for processing, validating and storing the data</li><li>Applied Statistical Process Control (SPC) to detect unusual variation in waiting times</li><li>Built an interactive Streamlit dashboard with trends, SPC outputs and data-quality information</li><li>Evaluated the prototype against nine literature-derived requirements and identified the limits of aggregate data for full quality assurance</li></ul>
+        <ul class="tags"><li>Python</li><li>SQL</li><li>SQLite</li><li>Streamlit</li><li>SPC</li><li>Data quality</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+      <article class="card" data-repo="segmentation">
+        <p class="status">Jul 2026 &middot; Machine learning &middot; Retail analytics</p>
+        <h3>Customer Segmentation and Retention Analysis</h3>
+        <p>Segmentation and retention analysis of an online retail transaction dataset: data cleaning, exploratory analysis, RFM analysis, K-Means clustering and cohort-based retention analysis.</p>
+        <ul class="pts"><li>Identified customer groups such as Champions, Loyal Customers, At Risk and Hibernating customers to support targeted marketing and retention</li></ul>
+        <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+      <article class="card" data-repo="xray">
+        <p class="status">Mar &ndash; Apr 2026 &middot; Deep learning</p>
+        <h3>Chest X-ray Classification using CNNs (PyTorch)</h3>
+        <p>Deep learning models for automated chest X-ray classification. I built fully connected and convolutional networks, compared their performance, and improved accuracy with hyperparameter tuning, dropout and optimised training.</p>
+        <ul class="pts"><li>Evaluated with accuracy, precision, recall, F1-score, confusion matrix and learning curves</li><li>The basic model outperformed the deeper variants</li></ul>
+        <ul class="tags"><li>Python</li><li>PyTorch</li><li>CNN</li><li>Evaluation metrics</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+      <article class="card" data-repo="breast">
+        <p class="status">Machine learning &middot; Healthcare</p>
+        <h3>Breast Cancer Diagnostic Classification</h3>
+        <p>End-to-end machine learning pipeline to classify tumours as malignant or benign using the Wisconsin Breast Cancer Dataset.</p>
+        <ul class="pts"><li>Exploratory analysis of 30 clinical features, with t-tests and Kruskal-Wallis tests</li><li>PCA for dimensionality reduction (95% variance retained)</li><li>Compared Random Forest, KNN and K-Means</li><li>Discussed AI transparency and explainability in clinical decision support</li></ul>
+        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>PCA</li><li>Random Forest</li><li>KNN</li><li>K-Means</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+      <article class="card" data-repo="severn">
+        <p class="status">Time series &middot; Environmental data</p>
+        <h3>River Severn Flow: STL Decomposition</h3>
+        <p>STL decomposition of River Severn flow data from 2000 to 2025, separating trend, seasonality and residual. Results exported to an Excel workbook with four component charts.</p>
+        
+        <ul class="tags"><li>Python</li><li>Time series</li><li>STL</li><li>Excel</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+      <article class="card" data-repo="datasafe">
+        <p class="status">MSc coursework &middot; Cloud</p>
+        <h3>AWS Cloud Infrastructure for DataSafe Insurance</h3>
+        <p>Coursework project simulating consultancy for a fictional insurance company: design, deployment and validation of a full-stack AWS solution.</p>
+        <ul class="pts"><li>Stored a customer dataset in S3, imported it into DynamoDB and queried it with scan and filter logic</li><li>Built a reusable EC2 AMI with R installed and validated it by launching a new instance and running an R script</li><li>Designed a VPC with one public and two private subnets and hosted an Apache web server on a public EC2 instance</li></ul>
+        <ul class="tags"><li>AWS EC2</li><li>S3</li><li>DynamoDB</li><li>VPC</li><li>AMI</li><li>Apache</li><li>R</li></ul>
+        <span class="spacer"></span>
+        <a class="more repo" href="https://github.com/harithas17" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- BACKGROUND -->
+<section id="background">
+  <div class="wrap">
+    <h2>Education &amp; experience</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="two">
+      <div>
+        <h3>Experience</h3>
+        <div class="tl">
+          <div class="item">
+            <h4>Data Analyst Intern</h4>
+            <div class="meta">Virtusa, Sri Lanka &middot; Mar &ndash; Jun 2023</div>
+            <ul>
+              <li>Collected, cleaned and validated business data from multiple sources, and ran data quality checks</li>
+              <li>Wrote SQL queries to extract and manipulate data; used Excel and Python to find trends and patterns</li>
+              <li>Helped build Power BI dashboards and reports to monitor business performance and KPIs</li>
+              <li>Prepared regular analytical reports and documented findings, working with senior data analysts, business analysts and development teams</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h4>Retail Assistant</h4>
+            <div class="meta">Convenience store, Pontypridd &middot; 2025 &ndash; 2026</div>
+            <ul><li>Customer service and teamwork in a fast-paced environment</li></ul>
+          </div>
+          <div class="item">
+            <h4>Clerk and Cashier</h4>
+            <div class="meta">Araliya Investment (Pvt) Ltd, Sri Lanka &middot; 2024 &ndash; 2025</div>
+            <ul>
+              <li>Processed 150+ customer transactions daily with 99% accuracy</li>
+              <li>Maintained financial records and improved inventory accuracy by 20%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <div class="tl">
+          <div class="item">
+            <h4>MSc Data Science</h4>
+            <div class="meta">University of South Wales &middot; Feb 2025 &ndash; Sep 2026</div>
+            <ul>
+              <li>Modules: Data Analysis, Machine Learning, Programming, Cloud Computing, Project Management</li>
+              <li>Dissertation: data-driven quality management system prototype using NHS waiting-time data</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h4>BSc Applied Mathematics and Computing</h4>
+            <div class="meta">University of Jaffna, Sri Lanka &middot; 2020 &ndash; 2023</div>
+            <ul>
+              <li>Mathematical modelling, statistics, optimisation, data structures and algorithms, web application development</li>
+              <li>Programming in Python, PHP, MySQL, HTML and CSS</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h4>AWS Certified Cloud Practitioner</h4>
+            <div class="meta">Amazon Web Services</div>
+            <ul><li>Foundation-level cloud certification; working towards Solutions Architect Associate</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">Tools I have used in projects.</p>
+    <div class="skills">
+      <div><h4>Data &amp; machine learning</h4>
+        <ul class="chips"><li>Python</li><li>PyTorch</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib / Seaborn</li><li>K-Means, RFM</li><li>PCA</li><li>Statistical testing</li><li>SPC</li><li>Time series</li></ul></div>
+      <div><h4>Databases &amp; BI</h4>
+        <ul class="chips"><li>SQL</li><li>SQLite</li><li>MySQL</li><li>Power BI</li><li>Excel</li><li>SAS</li><li>Streamlit</li></ul></div>
+      <div><h4>Cloud &amp; tools</h4>
+        <ul class="chips"><li>AWS (EC2, S3, DynamoDB, VPC, AMI)</li><li>Docker</li><li>Linux</li><li>Git / GitHub</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">I am open to entry-level data analyst, BI, data science and data engineering roles. The quickest way to reach me is email.</p>
+    <div class="contact-grid">
+      <ul class="clist">
+        <li><b>Email</b><span><a href="mailto:harithas.uthay@gmail.com">harithas.uthay@gmail.com</a></span></li>
+        <li id="phoneRow" class="hidden"><b>Phone</b><span><a id="phoneLink" href="#"></a></span></li>
+        <li><b>Location</b><span>Liverpool, England</span></li>
+        <li><b>LinkedIn</b><span><a href="https://www.linkedin.com/in/harithas28" target="_blank" rel="noopener">linkedin.com/in/harithas28</a></span></li>
+        <li><b>GitHub</b><span><a href="https://github.com/harithas17" target="_blank" rel="noopener">github.com/harithas17</a></span></li>
+        <li><b>CV</b><span><a href="Harithas%20Resume.pdf" download="Harithas_Uthayakumar_CV.pdf">Download PDF</a></span></li>
+      </ul>
+
+      <form id="contactForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="btn primary" type="submit">Send via email app</button>
+        <p class="note">This opens your email app with the message ready to send to me. If nothing opens, email me directly at the address on the left.</p>
+        <p id="formError" class="note" style="color:#b42318" role="alert"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="yr"></span> Harithas Uthayakumar &middot;
+    <a href="https://www.linkedin.com/in/harithas28" target="_blank" rel="noopener">LinkedIn</a> &middot;
+    <a href="https://github.com/harithas17" target="_blank" rel="noopener">GitHub</a></div>
+</footer>
+
+<script>
+  // Phone number (from the PHONE line at the top)
+  (function(){
+    var p = (typeof PHONE === "string") ? PHONE.trim() : "";
+    if (p) {
+      var a = document.getElementById("phoneLink");
+      a.textContent = p;
+      a.href = "tel:" + p.replace(/[^\d+]/g, "");
+      document.getElementById("phoneRow").classList.remove("hidden");
+    }
+    document.querySelectorAll("article[data-repo]").forEach(function(c){
+      var u = (typeof REPOS === "object" && REPOS[c.dataset.repo] || "").trim();
+      if (u) c.querySelector("a.repo").href = u;
+    });
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  })();
+
+  // Contact form -> opens the visitor's email app (no server needed on GitHub Pages)
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target, err = document.getElementById("formError");
+    var name = f.name.value.trim(), email = f.email.value.trim(),
+        subject = f.subject.value.trim(), msg = f.message.value.trim();
+    if (!name || !subject || !msg || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      err.textContent = "Please fill in every field with a valid email address.";
+      return;
+    }
+    err.textContent = "";
+    var body = msg + "\n\n-- " + name + " (" + email + ")";
+    window.location.href = "mailto:harithas.uthay@gmail.com?subject=" +
+      encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
